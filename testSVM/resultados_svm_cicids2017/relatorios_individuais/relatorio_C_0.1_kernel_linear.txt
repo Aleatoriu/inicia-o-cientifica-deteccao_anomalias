@@ -1,0 +1,10 @@
+Parâmetros: {'C': 0.1, 'kernel': 'linear'}
+
+              precision    recall  f1-score   support
+
+     Benigno       0.99      0.94      0.97    124180
+      Ataque       0.92      0.99      0.96     86636
+
+    accuracy                           0.96    210816
+   macro avg       0.96      0.97      0.96    210816
+weighted avg       0.96      0.96      0.96    210816

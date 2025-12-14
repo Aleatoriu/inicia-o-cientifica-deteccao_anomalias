@@ -1,0 +1,11 @@
+Modelo: RegressaoLogistica
+Parâmetros: {'C': 0.1, 'solver': 'liblinear'}
+
+              precision    recall  f1-score   support
+
+     Benigno       0.94      0.96      0.95    681396
+      Ataque       0.84      0.75      0.79    166967
+
+    accuracy                           0.92    848363
+   macro avg       0.89      0.86      0.87    848363
+weighted avg       0.92      0.92      0.92    848363
